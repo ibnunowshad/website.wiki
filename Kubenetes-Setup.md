@@ -1,7 +1,7 @@
 ## Kubernetes Master
 
 1. Initialize cluster master node:
-`kubeadmin init --apiserver-advertise-address $(hostname -i)~
+`kubeadmin init --apiserver-advertise-address $(hostname -i)`
 
 1. Initialize cluster networking:
 
